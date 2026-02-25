@@ -59,7 +59,7 @@ int main(){
         data1,
         bytesToRead,
         &bytesRead,  // Pass the ADDRESS of bytesRead
-        NULL
+        NULL // No overlapped structure
     );
 
     if(bFile == FALSE){
